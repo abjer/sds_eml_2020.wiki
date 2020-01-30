@@ -6,7 +6,8 @@ This page contains a list of the readings for each week. Books will only be refe
 
 
 Week 1: *Recap and generalization error*
-- Raschka 2017,  Chapter 6 (pp. 203-205)
+- Raschka 2017,  Chapter 6 (pp. 185-218)
+- [Nadeau, C. and Bengio, Y., 2003. Inference for the generalization error. *Machine Learning*, 52(3) pp. 307-313.](https://doi.org/10.1023/A:1024068626366)
 
 <br>
 
