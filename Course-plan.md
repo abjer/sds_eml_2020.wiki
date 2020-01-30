@@ -11,11 +11,12 @@ Session|Lecture date|Lecturer
 #7: Spatial data | Mar. 20|ABN
 #8: Discrete choice models |Mar. 27|ABN
 #9: Networks 1|Apr.  3|UA
-**EASTER  BREAK**|
+**EASTER  BREAK**||
 #10: Networks 2|Apr. 17|UA
 #11: Networks 3|Apr. 24|UA
 #12: Networks 4|May 1|UA/ABN
-#13: Networks 5|May 8|UA/ABN
+**GREAT PRAYER DAY**||
+#13: Networks 5|May 15|UA/ABN
 #14: Q&A|TBD|UA/ABN
 
 
