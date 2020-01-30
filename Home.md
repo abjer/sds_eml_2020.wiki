@@ -10,8 +10,6 @@ In the side-bar, there are pages where you can read about other important detail
 
 Finally, have a look at the `<> Code` tab (above, left). That's where we will be sharing all the files used in the course, which includes exercises and assignments mostly.
 
-Before the course starts we expect that you have [prepared for the course]().
+Before the course starts we expect that you have [prepared for the course](https://github.com/abjer/sds_eml_2020/wiki/Preparation-for-course).
 
-Take a look at the teaching schedule in the [syllabus]() and the [course plan]()
-
-
+Take a look at the teaching schedule in the [syllabus](https://github.com/abjer/sds_eml_2020/wiki/Syllabus) and the [course plan](https://github.com/abjer/sds_eml_2020/wiki/Course-plan)
