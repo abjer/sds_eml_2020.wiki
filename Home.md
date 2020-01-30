@@ -5,7 +5,7 @@ Welcome to the course wiki for [Social Data Science: Econometrics and Machine Le
 In the side-bar, there are pages where you can read about other important details of the course, such as general course preparation, the timeline, assignments, evaluation and more. The teaching is scheduled: 
 
 - Lectures: **Friday 10-13 in CSS 2-1-12**, beginning Friday Feb. 7.
-- Exercise class 1: **Thursday 16-18 in CSS 2-0-30**, beginning Friday Feb. 13.
+- Exercise class 1: **Thursday 16-18 in CSS 2-0-30**, beginning Thursday Feb. 13.
 - Exercise class 2: **Friday 8-10 in CSS 2-0-30**, beginning Friday Feb. 14.
 
 Finally, have a look at the `<> Code` tab (above, left). That's where we will be sharing all the files used in the course, which includes exercises and assignments mostly.
