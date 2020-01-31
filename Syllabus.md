@@ -11,6 +11,7 @@ Week 1: *Recap and generalization error*
 <br>
 
 Week 2: *Tree- and kernel based supervised ML models, bootstrapping, bagging and boosting*
-- Raschka 2017, Chapter 3 (pp. 88-104)
-- Chapter 7 (pp. 240-253)
-- Chapter 10 (pp.339-344)
+- Raschka 2017
+    - Chapter 3 (pp. 88-104)
+    - Chapter 7 (pp. 240-253)
+    - Chapter 10 (pp.339-344)
