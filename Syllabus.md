@@ -21,3 +21,8 @@ Week 3: *Unsupervised learning and dimensionality reduction*
 - Raschka 2017
     - Chapter 5 (pp.141-165); feel free to skip from *Computing the scatter matrices* and continue reading at *Projecting samples onto the new feature space* (i.e. skip pp. 158-161).
     - Chapter 11 (pp. 347-378)
+
+<br>
+**References**
+* Raschka, Sebastian. Python machine learning. Packt Publishing Ltd, 2015.
+* Nadeau, Claude, and Yoshua Bengio. "Inference for the generalization error." Advances in neural information processing systems, 2000.
