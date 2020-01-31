@@ -15,3 +15,5 @@ Week 2: *Tree- and kernel based supervised ML models, bootstrapping, bagging and
     - Chapter 3 (pp. 88-104)
     - Chapter 7 (pp. 240-253)
     - Chapter 10 (pp.339-344)
+
+Week 3: *Dimensionality reduction and unsupervised learning*
