@@ -1,6 +1,6 @@
 ### An overview
 
-In preparing for the course, we advise that you invest significant time exercising your coding skills in Python. Once classes start, we expect that you have a basic understanding of Python and some of its core data science packages. Before the first exercise class begin there will be a mandatory assignment that has to be handed in. This should give you an indication how rusty or how skilled you are.
+In preparing for the course, we advise that you invest significant time exercising your coding skills in Python. Once classes start, we expect that you have a basic understanding of Python and some of its core data science packages. 
 
 Should you prepare? 
 - If you have taken our summer course that should be sufficient. You may want to refresh your memories and skills with pandas, numpy and scikit-learn.
