@@ -1,4 +1,4 @@
-![andreas](https://www2.adm.ku.dk/selv/pls/prt_www40.hentindhold_cms?p_personid=296313)
+![andreas](https://sodas.ku.dk/people/Andreas-Bjerre-Nielsen-140x174.jpg)
 
 [Andreas Bjerre-Nielsen](https://abjer.github.io) (ABN)
 
