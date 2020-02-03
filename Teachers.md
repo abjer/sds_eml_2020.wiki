@@ -6,6 +6,6 @@
 
 [Ulf Aslak Jensen](http://forskning.ku.dk/find-en-forsker/?pure=da%2Fpersons%2Fulf-aslak-jensen(b952f37e-e556-4828-bfac-acdadb087fc8).html) (UA)
 
-![kristian](https://storage.googleapis.com/kaggle-avatars/images/687307-fb.jpg)
+![kristian](https://www.econ.ku.dk/cebi/staff/Kristian-U.O.-Larsen_120x90.jpg)
 
 [Kristian Urup Larsen](https://kristianuruplarsen.github.io/) (KUL)
