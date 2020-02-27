@@ -28,7 +28,7 @@ Week 4: *Model interpretation, and potential outcomes and causal trees*
 - Angrist 2008:
     - Chapter 2 
     - Chapter 3, sections 3.1-3.3
-- [Athey, S., & Imbens, G. (2016). Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences, 113(27), 7353-7360.](https://www.pnas.org/content/113/27/7353)
+- [Athey, S., & Imbens, G. (2016). Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences, 113(27), 7353-7360.](https://doi.org/10.1073/pnas.1510489113)
 
 <br>
 
