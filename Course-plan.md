@@ -5,8 +5,8 @@ Session|Lecture date|Lecturer
 #1: Intro and sampling |Feb.  7|ABN
 #2: Tree and kernel models|Feb. 14|UA
 #3: Unsupervised |Feb. 21|UA
-#4: Causal forest 1| Feb. 28|ABN
-#5: Causal forest 2|Mar.  6|ABN
+#4: Matching, causal tree| Feb. 28|ABN
+#5: Causal and generalized random forest |Mar.  6|ABN
 #6: Econometrics and ML |Mar.  13|ABN
 #7: Spatial data | Mar. 20|ABN
 #8: Discrete choice models |Mar. 27|ABN
