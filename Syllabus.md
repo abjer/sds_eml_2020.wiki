@@ -38,8 +38,7 @@ Week 4: *Model interpretation, and potential outcomes and causal trees*
 
 Week 5: *Causal Forest and Generalized Random Forest*
 - [Wager, S. and Athey, S., 2018. Estimation and inference of heterogeneous treatment effects using random forests. Journal of the American Statistical Association, 113(523), pp.1228-1242.](https://doi.org/10.1080/01621459.2017.1319839)
-- Athey, S., Tibshirani, J. and Wager, S., 2019. Generalized random forests. The Annals of Statistics, 47(2), pp.1148-1178.
-
+- [Athey, S., Tibshirani, J. and Wager, S., 2019. Generalized random forests. The Annals of Statistics, 47(2), pp.1148-1178.](https://doi.org/10.1214/18-AOS1709)
 
 <br>
 
