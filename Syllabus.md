@@ -35,7 +35,7 @@ Week 4: *Model interpretation, and potential outcomes and causal trees*
 - [Athey, S., & Imbens, G. (2016). Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences, 113(27), 7353-7360.](https://doi.org/10.1073/pnas.1510489113)
 
 <br>
-
+Week 4: *Causal forest and Generalized Random Forest*
 - [Wager, S. and Athey, S., 2018. Estimation and inference of heterogeneous treatment effects using random forests. Journal of the American Statistical Association, 113(523), pp.1228-1242.](https://doi.org/10.1080/01621459.2017.1319839)
 -Athey, S., Tibshirani, J. and Wager, S., 2019. Generalized random forests. The Annals of Statistics, 47(2), pp.1148-1178.
 
