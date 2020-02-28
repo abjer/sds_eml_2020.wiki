@@ -18,10 +18,14 @@ Week 2: *Tree- and kernel based supervised ML models, bootstrapping, bagging and
     - Chapter 7 (pp. 240-253)
     - Chapter 10 (pp.339-344)
 
+<br>
+
 Week 3: *Unsupervised learning and dimensionality reduction*
 - Raschka 2017
     - Chapter 5 (pp.141-165); feel free to skip from *Computing the scatter matrices* and continue reading at *Projecting samples onto the new feature space* (i.e. skip pp. 158-161).
     - Chapter 11 (pp. 347-378)
+
+<br>
 
 Week 4: *Model interpretation, and potential outcomes and causal trees*
 - [Lundberg, S. M., & Lee, S. I. (2017). A unified approach to interpreting model predictions. In Advances in neural information processing systems (pp. 4765-4774).](http://papers.nips.cc/paper/7062-a-unified-approach-to-interpreting-model-predicti)
@@ -31,6 +35,13 @@ Week 4: *Model interpretation, and potential outcomes and causal trees*
 - [Athey, S., & Imbens, G. (2016). Recursive partitioning for heterogeneous causal effects. Proceedings of the National Academy of Sciences, 113(27), 7353-7360.](https://doi.org/10.1073/pnas.1510489113)
 
 <br>
+
+- [Wager, S. and Athey, S., 2018. Estimation and inference of heterogeneous treatment effects using random forests. Journal of the American Statistical Association, 113(523), pp.1228-1242.](https://doi.org/10.1080/01621459.2017.1319839)
+-Athey, S., Tibshirani, J. and Wager, S., 2019. Generalized random forests. The Annals of Statistics, 47(2), pp.1148-1178.
+
+
+<br>
+
 
 ## Books
 
