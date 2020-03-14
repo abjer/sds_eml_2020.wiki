@@ -45,7 +45,10 @@ Week 5: *Causal Forest and Generalized Random Forest*
 Week 6: *Post-Lasso and Machine Learning for Economists*
 - [Athey, S. and Imbens, G.W., 2019. Machine learning methods that economists should know about. Annual Review of Economics, 11, pp.685-725.](https://doi.org/10.1146/annurev-economics-080217-053433)
 - [Mullainathan, S. and Spiess, J., 2017. Machine learning: an applied econometric approach. Journal of Economic Perspectives, 31(2), pp.87-106.](https://doi.org/10.1257/jep.31.2.87)
+- [Belloni, A., Chernozhukov, V., & Hansen, C. 2014. High-dimensional methods and inference on structural and treatment effects. Journal of Economic Perspectives, 28(2), pp. 29-50.](https://doi.org/10.1257/jep.28.2.29)
 - [Chernozhukov, V., Hansen, C. and Spindler, M., 2015. Post-selection and post-regularization inference in linear models with many controls and instruments. American Economic Review, 105(5), pp.486-90.](https://doi.org/10.1257/aer.p20151022)
+
+
 
 
 <br>
