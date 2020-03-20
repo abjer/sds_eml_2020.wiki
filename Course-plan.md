@@ -1,4 +1,4 @@
-## Lecture plan (preliminary)
+## Lectures, pre-corona
 
 Session|Lecture date|Lecturer
 -------|------------|------------
@@ -7,17 +7,21 @@ Session|Lecture date|Lecturer
 #3: Unsupervised |Feb. 21|UA
 #4: Matching, causal tree| Feb. 28|ABN
 #5: Causal and generalized random forest |Mar.  6|ABN
-#6: Econometrics and ML |Mar.  13|ABN
-#7: Spatial data | Mar. 20|ABN
-#8: Discrete choice models |Mar. 27|ABN
-#9: Networks 1|Apr.  3|UA
+
+## Discussion lectures, post-corona
+
+Session|Lecture time|Lecturer
+-------|------------|------------
+#6: Econometrics and ML |Mar.  24, 10-11|ABN
+#7: Spatial data | Mar. 27, 11-12 (tentative) |ABN
+#9: Networks  1|Apr.  3, 11-12|UA
 **EASTER  BREAK**||
-#10: Networks 2|Apr. 17|UA
-#11: Networks 3|Apr. 24|UA
-#12: Networks 4|May 1|UA/ABN
+#10: Networks 2|Apr. 17, 11-12|UA
+#11: Networks 3|Apr. 24, 11-12|UA
+#12: Networks 4|TBD|ABN
 **GREAT PRAYER DAY**||
-#13: Networks 5|May 15|UA/ABN
-#14: Q&A|TBD|UA/ABN
+#13: Networks 5|TBD|ABN
+#14: Overview and recap|TBD|UA/ABN
 
 
 
