@@ -13,7 +13,7 @@ Session|Lecture date|Lecturer
 Session|Lecture time|Lecturer
 -------|------------|------------
 #6: Econometrics and ML |Mar.  24, 10-11|ABN
-#7: Spatial data | Mar. 27, 11-12 (tentative) |ABN
+#7: Spatial data | Mar. 27, 11-12  |ABN
 #9: Networks  1|Apr.  3, 11-12|UA
 **EASTER  BREAK**||
 #10: Networks 2|Apr. 17, 11-12|UA
