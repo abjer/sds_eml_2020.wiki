@@ -49,6 +49,18 @@ Week 6: *Post-Lasso and Machine Learning for Economists*
 - [Chernozhukov, V., Hansen, C. and Spindler, M., 2015. Post-selection and post-regularization inference in linear models with many controls and instruments. American Economic Review, 105(5), pp.486-90.](https://doi.org/10.1257/aer.p20151022)
 
 
+Week 7: *Spatial data and methods for identification*
+- Gimond (2017)
+  - chapter 1, 2 and 9
+  - subsections 3.1.1, 5, 8.2, 8.3, 14.1
+- [Black, S. E. (1999). Do better schools matter? Parental valuation of elementary education. The Quarterly Journal of Economics, 114(2), 577-599.](https://doi.org/10.1162/003355399556070)
+- Optional inspirational reading:
+  - Good maps: Gimond (2017) chapter 4, 6
+  - Alex Hern in The Guardian on Jan 28, 2018: [*Fitness tracking app Strava gives away location of secret US army bases*](https://www.theguardian.com/world/2018/jan/28/fitness-tracking-app-gives-away-location-of-secret-us-army-bases)
+  - Ali Winston in The Verge on Feb 27, 2018: [*Palantir has secretly been using New Orleans to test its predictive policing technology*](https://www.theverge.com/2018/2/27/17054740/palantir-predictive-policing-tool-new-orleans-nopd)
+  - [Glaeser, E. L., Kincaid, M. S., & Naik, N. (2018). Computer Vision and Real Estate: Do Looks Matter and Do Incentives Determine Looks (No. w25174). National Bureau of Economic Research.](https://www.nber.org/papers/w25174.pdf)
+  - [Corrado, L., & Fingleton, B. (2012). Where is the economics in spatial econometrics?. Journal of Regional Science, 52(2), 210-239.](https://doi.org/10.1111/j.1467-9787.2011.00726.x)
+
 
 
 <br>
@@ -56,4 +68,5 @@ Week 6: *Post-Lasso and Machine Learning for Economists*
 ## Books
 
 - Angrist, J. D., & Pischke, J. S. (2008). Mostly harmless econometrics: An empiricist's companion. Princeton university press.
+- Gimond, Manuel. *Intro to GIS* and Spatial Analysis. Web book available free [here](https://mgimond.github.io/Spatial/index.html). Preprint, 2017.
 - Raschka, Sebastian. Python machine learning. Version 2. Packt Publishing Ltd, 2017.
