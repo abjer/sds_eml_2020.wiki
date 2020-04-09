@@ -62,6 +62,14 @@ Week 7: *Spatial data and methods for identification*
   - [Corrado, L., & Fingleton, B. (2012). Where is the economics in spatial econometrics?. Journal of Regional Science, 52(2), 210-239.](https://doi.org/10.1111/j.1467-9787.2011.00726.x)
 
 
+*Week 9*: Networks 1 - Introduction to networks: types, applications and limitations. Representing and describing networks.
+- [Network Science](http://networksciencebook.com/) chapter 1, 2. Specifically read the blocks [1.2-5], [2.1-5], [2.9-10].
+
+*Week 10*: Networks 2 - Random networks, statistics and clustering.
+- [Network Science](http://networksciencebook.com/) chapter 3.1-2, 3.8-9, 7.1-5, 9
+
+*Week 11*: Networks 3 - Spreading phenomena.
+- [Network Science](http://networksciencebook.com/) chapter 10.
 
 <br>
 
