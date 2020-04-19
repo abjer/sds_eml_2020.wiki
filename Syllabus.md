@@ -71,13 +71,13 @@ Week 7: *Spatial data and methods for identification*
 *Week 11*: Networks 3 - Spreading phenomena.
 - [Network Science](http://networksciencebook.com/) chapter 10.
 
-*Week 11*: Networks 4 - peer effects
+*Week 12*: Networks 4 - peer effects
 - [Sacerdote, B., 2001. Peer effects with random assignment: Results for Dartmouth roommates. The Quarterly journal of economics, 116(2), pp.681-704.](https://doi.org/10.3386/w7469)
 - [Sacerdote, B., 2011. Peer effects in education: How might they work, how big are they and how much do we know thus far?. In Handbook of the Economics of Education (Vol. 3, pp. 249-277). Elsevier.](https://doi.org/10.1016/b978-0-444-53429-3.00004-1)
 - [Carrell, S.E., Sacerdote, B.I. and West, J.E., 2013. From natural variation to optimal policy? The importance of endogenous peer group formation. Econometrica, 81(3), pp.855-882.](https://doi.org/10.3982/ecta10168)
 
 
-*Week 11*: Networks 5 - network formation.
+*Week 13*: Networks 5 - network formation.
 
 - [Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
 - [de Paula, A. (forthcoming). *Econometric Models of Network Formation*. Annual Review of Economics, 12.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
