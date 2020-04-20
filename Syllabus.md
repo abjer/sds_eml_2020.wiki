@@ -72,9 +72,10 @@ Week 7: *Spatial data and methods for identification*
 - [Network Science](http://networksciencebook.com/) chapter 10.
 
 *Week 12*: Networks 4 - peer effects
-- [Sacerdote, B., 2001. Peer effects with random assignment: Results for Dartmouth roommates. The Quarterly journal of economics, 116(2), pp.681-704.](https://doi.org/10.3386/w7469)
 - [Sacerdote, B., 2011. Peer effects in education: How might they work, how big are they and how much do we know thus far?. In Handbook of the Economics of Education (Vol. 3, pp. 249-277). Elsevier.](https://doi.org/10.1016/b978-0-444-53429-3.00004-1)
-- [Carrell, S.E., Sacerdote, B.I. and West, J.E., 2013. From natural variation to optimal policy? The importance of endogenous peer group formation. Econometrica, 81(3), pp.855-882.](https://doi.org/10.3982/ecta10168)
+- [Booij, A. S., Leuven, E., & Oosterbeek, H. (2017). Ability peer effects in university: Evidence from a randomized experiment. The review of economic studies, 84(2), 547-578.](https://doi.org/10.1093/restud/rdw045)
+- pages 853-902 in [Blume, L. E., Brock, W. A., Durlauf, S. N., & Ioannides, Y. M. (2011). Identification of social interactions. In Handbook of social economics (Vol. 1, pp. 853-964). North-Holland.](https://doi.org/10.1016/b978-0-444-53707-2.00001-3)
+
 
 
 *Week 13*: Networks 5 - network formation.
