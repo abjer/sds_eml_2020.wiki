@@ -81,7 +81,7 @@ Week 7: *Spatial data and methods for identification*
 *Week 13*: Networks 5 - network formation.
 
 - [Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
-- [de Paula, A. (forthcoming). *Econometric Models of Network Formation*. Annual Review of Economics, 12.](http://arxiv.org/abs/1910.07781)
+- [de Paula, A. (forthcoming). *Econometric Models of Network Formation*. Annual Review of Economics, 12.](https://arxiv.org/pdf/1910.07781.pdf)
 - [Chandrasekhar, A. (2016). Econometrics of network formation. *The Oxford Handbook of the Economics of Networks*.  303-357.](https://web.stanford.edu/~arungc/NetworkFormation.pdf)
 
 
