@@ -87,7 +87,7 @@ Week 7: *Spatial data and methods for identification*
 
 - Inspirational background reading (not curriculum): 
   - [Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
-
+  - [McPherson, M., Smith-Lovin, L., & Cook, J. M. (2001). *Birds of a feather: Homophily in social networks*. Annual review of sociology, 27(1), 415-444.](https://doi.org/10.1146/annurev.soc.27.1.415)
 
 <br>
 
