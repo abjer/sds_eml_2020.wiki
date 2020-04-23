@@ -75,14 +75,18 @@ Week 7: *Spatial data and methods for identification*
 - [Sacerdote, B., 2011. Peer effects in education: How might they work, how big are they and how much do we know thus far?. In Handbook of the Economics of Education (Vol. 3, pp. 249-277). Elsevier.](https://doi.org/10.1016/b978-0-444-53429-3.00004-1)
 - [Booij, A. S., Leuven, E., & Oosterbeek, H. (2017). Ability peer effects in university: Evidence from a randomized experiment. The review of economic studies, 84(2), 547-578.](https://doi.org/10.1093/restud/rdw045)
 - pages 853-902 in [Blume, L. E., Brock, W. A., Durlauf, S. N., & Ioannides, Y. M. (2011). Identification of social interactions. In Handbook of social economics (Vol. 1, pp. 853-964). North-Holland.](https://doi.org/10.1016/b978-0-444-53707-2.00001-3)
+- pages 262-292 in [de Paula, A. (2017). Econometrics of network models. In Advances in economics and econometrics: Theory and applications, eleventh world congress (pp. 268-323). Cambridge: Cambridge University Press.](https://www.ucl.ac.uk/~uctpand/econometrics_of_network_models_2017.pdf)
 
 
 
 *Week 13*: Networks 5 - network formation.
-
-- [Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
+- [Chandrasekhar, A. G., & Jackson, M. O. (2016). A network formation model based on subgraphs. Available at SSRN 2660381.](http://dx.doi.org/10.2139/ssrn.2660381)
+- [de Paula, A. (2017). Econometrics of network models. In Advances in economics and econometrics: Theory and applications, eleventh world congress (pp. 268-323). Cambridge: Cambridge University Press.](https://www.ucl.ac.uk/~uctpand/econometrics_of_network_models_2017.pdf)
 - [de Paula, A. (forthcoming). *Econometric Models of Network Formation*. Annual Review of Economics, 12.](https://arxiv.org/pdf/1910.07781.pdf)
-- [Chandrasekhar, A. (2016). Econometrics of network formation. *The Oxford Handbook of the Economics of Networks*.  303-357.](https://web.stanford.edu/~arungc/NetworkFormation.pdf)
+ 
+
+- Inspirational background reading (not curriculum): 
+  - [Rivera, M. T., Soderstrom, S. B., & Uzzi, B. (2010). *Dynamics of dyads in social networks: Assortative, relational, and proximity mechanisms*. Annual Review of Sociology, 36, 91-115.](https://doi.org/10.1146/annurev.soc.34.040507.134743)
 
 
 <br>
