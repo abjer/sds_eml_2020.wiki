@@ -18,9 +18,10 @@ Session|Lecture time|Lecturer
 **EASTER  BREAK**||
 #10: Networks 2|Apr. 17, 11-12|UA
 #11: Networks 3|Apr. 24, 11-12|UA
-#12: Networks 4|May 15|ABN
+**LABOR DAY**||
 **GREAT PRAYER DAY**||
-#13: Networks 5|May 22|ABN
+#12: Networks 4|May 15, 11-12|ABN
+#13: Networks 5|May 22, 11-12|ABN
 #14: Overview and recap|TBD|UA/ABN
 
 
