@@ -22,7 +22,7 @@ Session|Lecture time|Lecturer
 **GREAT PRAYER DAY**||
 #12: Networks 4|May 15, 11-12|ABN
 #13: Networks 5|May 22, 11-12|ABN
-#14: Overview and recap|TBD|UA/ABN
+#14: Overview and recap|June 8-12 (TBD) |ABN
 
 
 
